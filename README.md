@@ -9,5 +9,3 @@ Programma per Windows per lavorare sui PDF: unire, dividere, organizzare, compri
 3. Apri la cartella `OfficinaPDF` e avvia `OfficinaPDF.exe`.
 
 Se Windows mostra **"Windows ha protetto il PC"**: clicca *Ulteriori informazioni* → *Esegui comunque* (il programma non è firmato digitalmente).
-
-In alternativa puoi scaricare `OfficinaPDF-Windows.zip` ed estrarlo a mano.
